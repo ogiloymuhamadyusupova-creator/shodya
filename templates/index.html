@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@400..800&display=swap"
+        rel="stylesheet">
+</head>
+
+
+<body>
+    <!-- Asosiy rasm konteyneri (relative qilindi) -->
+    <div class="relative min-h-screen w-full h-[926px] bg-[url('https://pixel-perfect-picture-5341.lovable.app/assets/hero-waves-CZLepDzf.jpg')] bg-cover bg-center bg-no-repe
+        at overflow-hidden">
+
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#041824]/85 via-[#062230]/75 to-[#03131d]/90"></div>
+
+        <!-- 2-QATLAM: Haqiqiy rasmdagidek mayin katakcha (grid) chiziqlari -->
+        <div
+            class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:64px_64px]">
+        </div>
+        <!-- Sichqoncha ortidan yuruvchi nurli soya qatlami -->
+        <div id="kursor-nuri" class="pointer-events-none fixed inset-0 z-20 transition-opacity duration-300"></div>
+
+
+        <!-- SIZNING BARCHA ELEMENTLARINGIZ (qora qatlam ustida turishi uchun relative z-10 berildi) -->
+        <div class="relative z-10">
+            <div class="p-6">
+                <div
+                    class="fixed z-50 flex ml-[160px] items-center gap-[10px] w-[1152px] h-[57px] border border-transparent hover:border-[#9bb6de]/50 hover:bg-[#9bb6de]/20 hover:backdrop-blur-sm transition-all duration-300 px-4 rounded-[30px] cursor-pointer">
+                    <div
+                        class="flex w-[38px] h-[38px] items-center justify-center rounded-full bg-gradient-to-br from-[#49a5ab] to-[#1f6481]">
+                        <svg class="w-[16px] h-[16px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                            fill="none" stroke="#04202e" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <path
+                                d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                            <path
+                                d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                            <path
+                                d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                        </svg>
+                    </div>
+                    <h1 class="text-[#fff] text-[18px] font-bold">Tidal</h1>
+                    <div class="flex gap-[15px] ml-[300px]">
+                        <div
+                            class="w-[101px] pl-[18px] pt-[7px] h-[36px] bg-[#9bb6de]/30 hover:backdrop-blur-sm transition-all duration-300 px-4 rounded-[20px] cursor-pointer">
+                            <h2 class="text-[#fff] text-[14px] font-semibold">Showcase</h2>
+                        </div>
+                        <h2 class="text-[#d0def2]/70 mt-[10px] text-[14px] font-semibold">Live demos</h2>
+                        <h2 class="text-[#d0def2]/70 mt-[10px] text-[14px] font-semibold">Playground</h2>
+                    </div>
+                    <div
+                        class="flex w-[96px] font-semibold ml-[320px] text-[#000] h-[40px] items-center justify-center rounded-full bg-gradient-to-br from-[#49a5ab] to-[#1f6481]">
+                        <h1>Try in live</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div
+                class="flex gap-[10px] pl-[10px] w-[335px] p-[5px] h-[33px] border-[1px] border-[#9bb6de]/30 rounded-[15px] bg-[#9bb6de]/10 items-center ml-[580px] mt-[90px]">
+                <img width="25" height="25" src="https://img.icons8.com/small/16/62c0b7/sparkling.png"
+                    alt="sparkling" />
+                <h1 class="text-[#d0def2]/70 mt-[0px] text-[14px] font-semibold">Every pixel on this page moves for a
+                    reason</h1>
+            </div>
+
+
+            <style>
+                @keyframes suzish {
+
+                    0%,
+                    100% {
+                        transform: translateY(0px);
+                    }
+
+                    50% {
+                        transform: translateY(-20px);
+                    }
+                }
+
+                .dew {
+                    animation: suzish 10s ease-in-out infinite;
+                }
+            </style>
+
+            <div
+                class="dew left-[120px] top-[220px] absolute w-[100px] h-[33px] flex gap-[10px] pl-[10px] p-[5px] border-[1px] border-[#9bb6de]/30 rounded-[15px] bg-[#9bb6de]/10 items-center">
+                <div class="bg-[#63C1B8] w-[6px] h-[6px] rounded-full"></div>
+                <h1 class="text-[#d0def2]/70 mt-[0px] text-[14px] font-semibold">spring()</h1>
+            </div>
+            <style>
+                @keyframes suzish {
+
+                    0%,
+                    100% {
+                        transform: translateY(0px);
+                    }
+
+                    50% {
+                        transform: translateY(-20px);
+                    }
+                }
+
+                .dew {
+                    animation: suzish 10s ease-in-out infinite;
+                }
+            </style>
+
+            <div
+                class="dew left-[120px] top-[720px] absolute w-[100px] h-[33px] flex gap-[10px] pl-[10px] p-[5px] border-[1px] border-[#9bb6de]/30 rounded-[15px] bg-[#9bb6de]/10 items-center">
+                <div class="bg-[#63C1B8] w-[6px] h-[6px] rounded-full"></div>
+                <h1 class="text-[#d0def2]/70 mt-[0px] text-[14px] font-semibold">60 fps
+                </h1>
+            </div>
+
+            <style>
+                @keyframes suzish {
+
+                    0%,
+                    100% {
+                        transform: translateY(0px);
+                    }
+
+                    50% {
+                        transform: translateY(-20px);
+                    }
+                }
+
+                .dew {
+                    animation: suzish 10s ease-in-out infinite;
+                }
+            </style>
+
+            <div
+                class="dew right-[120px] top-[270px] absolute w-[133px] h-[33px] flex gap-[10px] pl-[10px] p-[5px] border-[1px] border-[#9bb6de]/30 rounded-[15px] bg-[#9bb6de]/10 items-center">
+                <div class="bg-[#63C1B8] w-[6px] h-[6px] rounded-full"></div>
+                <h1 class="text-[#d0def2]/70 mt-[0px] text-[14px] font-semibold">stagger 0.06s
+                </h1>
+            </div>
+            <style>
+                @keyframes suzish {
+
+                    0%,
+                    100% {
+                        transform: translateY(0px);
+                    }
+
+                    50% {
+                        transform: translateY(-20px);
+                    }
+                }
+
+                .dew {
+                    animation: suzish 10s ease-in-out infinite;
+                }
+            </style>
+
+            <div
+                class="dew right-[120px] top-[770px] absolute w-[110px] h-[33px] flex gap-[10px] pl-[10px] p-[5px] border-[1px] border-[#9bb6de]/30 rounded-[15px] bg-[#9bb6de]/10 items-center">
+                <div class="bg-[#63C1B8] w-[6px] h-[6px] rounded-full"></div>
+                <h1 class="text-[#d0def2]/70 mt-[0px] text-[14px] font-semibold">layoutId
+
+                </h1>
+            </div>
+
+            <h1
+                class="font-['Syne'] font-extrabold mt-[30px] text-center text-[112px] leading-[0.95] tracking-normal text-white">
+                Motion <br>
+                that <br>
+                <span class="bg-gradient-to-r from-[#52b6bd] via-[#68c9c7] to-[#3f9ca8] bg-clip-text text-transparent">
+                    feels like <br>
+                    water.
+                </span>
+            </h1>
+            <h1
+                class=" font-['Plus Jakarta Sans'] text-center mt-[30px] text-[#d0def2]/70 mt-[0px] text-[18px] font-semibold">
+                A living
+                gallery of springs, staggers, gestures and scroll effects. Drag <br> them, tap them, tune them.</h1>
+
+            <div class="flex gap-[20px]  ml-[520px] mt-[30px]">
+
+                <div
+                    class="flex gap-[10px] text-[#000] font-semibold w-[224px] h-[48px] items-center justify-center rounded-full bg-gradient-to-br from-[#49a5ab] to-[#1f6481]">
+                    <h1>Explore the demos</h1> <img width="18" height="18"
+                        src="https://img.icons8.com/material-two-tone/24/1A1A1A/down--v1.png" alt="down--v1" />
+                    <path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                    <path
+                        d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                    <path
+                        d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+                    </svg>
+                </div>
+                <div
+                    class="flex gap-[10px] pl-[20px] w-[224px] p-[5px] h-[48px] border-[1px] border-[#9bb6de]/30 rounded-[25px] bg-[#9bb6de]/10 items-center ">
+
+
+                    <h1 class="text-[#d0def2]/70  text-[14px] font-semibold">Open the playground</h1>
+                    <img width="18" height="18" src="https://img.icons8.com/ios-filled/50/ffffff/right--v1.png"
+                        alt="right--v1" />
+                </div>
+            </div>
+             <style>
+                @keyframes suzish {
+
+                    0%,
+                    100% {
+                        transform: translateY(0px);
+                    }
+
+                    50% {
+                        transform: translateY(-15px);
+                    }
+                }
+
+                .dew {
+                    animation: suzish 5s ease-in-out infinite;
+                }
+            </style>
+ <div
+                class=" left-[735px] bottom-[-85px] absolute w-[28px] h-[44px] flex gap-[10px] pl-[10px] p-[5px] border-[1px] border-[#9bb6de]/30 rounded-[15px] bg-[#9bb6de]/10 items-center">
+                <div class="dew bg-[#63C1B8] w-[6px] h-[6px] rounded-full"></div>
+              
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        const nur = document.getElementById('kursor-nuri');
+
+        window.addEventListener('mousemove', (e) => {
+            nur.style.background = `radial-gradient(600px circle at ${e.clientX}px ${e.clientY}px, rgba(99, 193, 184, 0.14), transparent 80%)`;
+        });
+    </script>
+</body>
+
+</html>
